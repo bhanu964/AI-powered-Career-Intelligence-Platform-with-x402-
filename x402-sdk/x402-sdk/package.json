@@ -1,0 +1,45 @@
+{
+  "name": "@bhanu/x402-sdk",
+  "version": "1.0.0",
+  "description": "Portable, zero-dependency x402 payment protocol SDK for React & Vite on Algorand",
+  "main": "index.ts",
+  "module": "index.ts",
+  "types": "index.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "keywords": [
+    "x402",
+    "algorand",
+    "usdc",
+    "payments",
+    "react",
+    "vite",
+    "micropayments",
+    "web3"
+  ],
+  "author": "Bhanu Prasad",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "dependencies": {
+    "@algorandfoundation/algokit-utils": "^9.0.0",
+    "@blockshake/defly-connect": "^1.2.1",
+    "@perawallet/connect": "^1.6.0",
+    "@txnlab/use-wallet": "^4.0.0",
+    "@txnlab/use-wallet-react": "^4.6.0",
+    "@x402-avm/avm": "^2.6.1",
+    "@x402-avm/core": "^2.6.1",
+    "@x402-avm/fetch": "^2.6.1",
+    "algosdk": "^3.6.0",
+    "lute-connect": "^1.7.0",
+    "notistack": "^3.0.2"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "typescript": "^5.0.0"
+  }
+}
